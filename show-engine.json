@@ -1,1 +1,12 @@
-
+{
+  "show_name": "Ace Miles Show Engine",
+  "version": "1.0",
+  "character": "Ace Miles",
+  "acts": [
+    {
+      "title": "Opening",
+      "effect": "Audience hook / story setup",
+      "method": "mentalism / scripting"
+    }
+  ]
+}
